@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Phone reviews",
+    "slug": "Phone-reviews",
+    "version": "2.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "bundleIdentifier": "com.moekaung.phonereviews",
+      "buildNumber": "2.0.0",
+      "supportsTablet": true,
+      "config": {
+        "googleMobileAdsAppId": "ca-app-pub-3940256099942544~1458002511"
+      }
+    },
+    "android": {
+      "googleServicesFile": "./google-services.json",
+      "package": "com.moekaung.phonereviews",
+      "versionCode": 2,
+      "config": {
+        "googleMobileAdsAppId": "ca-app-pub-2472405866346270~7402057344"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  },
+  "assetBundlePatterns": ["assets/*"]
+}
